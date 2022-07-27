@@ -1,5 +1,12 @@
 # Additional Scripts that Might be Helpful
 
+We provide a number of additional scripts that are not necessary for training and using the sentence simplification model but that can be used for e.g. faster preprocessing, plotting, tuning.  
+
+See 
+* for further information on scripts to assist the preprocessing steps
+* for further information on scripts creating configuration files for hyperparameter tuning
+* for further information on scripts related to checking and transforming texts tokenized using the sentencepiece tokenizer
+
 ## Preprocessing 
 
 ### Parallel Feature Extraction

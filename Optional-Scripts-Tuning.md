@@ -1,5 +1,12 @@
 ### Tune Learning Rate
 
+`python parameter_tuning.py --n [number configurations] --lr [start lr] --step [stepsize] --run [True|False] --exp [start ID]`
+* `number configurations`: number of configuration files to create
+* `start lr`: the smallest learning rate
+* `stepsize`: step size for increasing the learning rate for each configuration (i.e. largest learning rate will be start_lr + stepsize*number_configurations)
+* `run`: optional
+* `exp`: optional
+
 ### Evaluation Results
 
 `python evaluation_overview.py--out [overview file] --exps [list of exp ids]`

@@ -16,7 +16,6 @@ The learning rate in the first config file will be `start lr`, and increase by `
 
 All other parameters are kept the same in all configuration files and can be set at the beginning of the parameter_tuning.py script. 
 
-**Note**: depending on the OS there might be an issue with the new line character at the end of each command in the .sh files created. 
 
 ### Evaluation Results
 

@@ -21,6 +21,7 @@ The original and preprocessed files get compared line by line, hence sentences t
 The format of the file is the same as the format of different_after_tokenization.txt.
 
 
+**Nicer Formatting for Manual Comparisons**
 
 If sentencpiece was used as the tokenizer, the sentences in the preprocessed files are not that nice for manual inspection. In order to format the sentences in the preprocessed files such that they are easier to read, i.e. "de-tokenize" the text, the following script can be used: <br>
 Run `python format_output.py --file [file] --new [new file]` <br>

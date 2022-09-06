@@ -66,6 +66,5 @@ The sentence in the small test data set from which the examples are taken was cr
 | Kommt es zu keiner Einigung, drohen weitere Streiks. | Kommt es zu keiner Einigung, drohen weitere Streiks. |
 | Das kündigte SPD-Gesundheitsminister Karl Lauterbach am Mittwoch an. | Das kündigte Gesundheitsminister Karl Lauterbach am vergangenen Mittwoch an. |
 | Strom wird teilweise in eigenen Anlagen erzeugt. | Strom wird in eigenen Anlagen teilweise erzeugt. |
-| Es könne Sinn machen, AKW länger laufen zu lassen als geplant, sagt der Kanzler. | Es ist möglich, dass Sinn macht, AKW länger als geplant zu lassen, sagt der Kanzler.
-In Mülheim an der Ruhr besichtigte er die Nord-Stream-1-Turbine, die von Kanada gewartete. |
+| Es könne Sinn machen, AKW länger laufen zu lassen als geplant, sagt der Kanzler. | Es ist möglich, dass Sinn macht, AKW länger als geplant zu lassen, sagt der Kanzler. |
 

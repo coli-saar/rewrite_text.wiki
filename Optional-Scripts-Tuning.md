@@ -21,7 +21,7 @@ All other parameters are kept the same in all configuration files and can be set
 
 To get an overview .csv table for the evaluation results of different trained models the following script can be used: 
 
-`python evaluation_overview.py--out [overview file] --exps [list of exp ids]`
+`python evaluation_overview.py --out [overview file] --exps [list of exp ids]`
 * `overview file`: path to the file that gets created, should be a .csv file 
 * `list of exp ids`: optional, list of all IDs of the experiments that should be included in the overview table, if not provided then all the results from the experiments corresponding to all configuration files in ./configs/parameter_tuning are used
 

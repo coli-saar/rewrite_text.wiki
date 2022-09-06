@@ -11,4 +11,4 @@ See
 
 ## Examples for Rewritten Sentences
 
-For a number of examples of the output of a trained model with different feature values at inference time see [Inference Examples](https://github.com/coli-saar/rewrite_text/wiki/Inference-Examples)
+For a number of examples of the output of a trained model with different control token values at inference time see [Inference Examples](https://github.com/coli-saar/rewrite_text/wiki/Inference-Examples)

@@ -15,7 +15,7 @@ See [here](https://github.com/coli-saar/rewrite_text/wiki/Check-Preprocessed-Cor
 
 The following script can be used to create a .tsv file with source sentences and corresponding (generated) target sentences in one line, separated by a \tab. Additionally, the flag `--sort` can be used to sort the sentences by the length (number of tokens) of the source sentences. 
 
-`python pair_source_target.py --src [source_file] --tgt [target file] --out [output_file]`
+`python pair_source_and_target.py --src [source_file] --tgt [target file] --out [output_file]`
 * `source_file`: path to the file with the source sentences
 * `target_file`: path to the file with the corresponding (generated) target sentences
 * `output_file`: path to the output file 

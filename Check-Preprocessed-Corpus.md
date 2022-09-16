@@ -2,7 +2,7 @@
 
 The script compare_prep_corpus.py can be used to compare the original corpus with the corpus after preprocessing. <br>
 Running <br>
-`python compare_prep_corpus.py --l [language]` --tokenizer [tokenizer] <br>
+`python compare_prep_corpus.py --l [language] --tokenizer [tokenizer]` <br>
 will run the comparison for all six corpus files (i.e. train.src, train.tgt, test.src, ...) in the data/[language] folder and the data_reprocessed[language]/dependency_frequency_length_levenshtein folder. <br>
 `--tokenizer` should be either 'spacy' or 'sentpiece' and must match the type of tokenizer used to create the preprocessed corpus. <br>
 Two output files 'different_after_tokenization.txt' and 'different_after_preprocessing.txt' will be created.

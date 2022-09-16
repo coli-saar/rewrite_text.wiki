@@ -8,8 +8,8 @@ In order to create the shards run
 `python shard_processing_create.py --lang LANG --lines LINES --split SPLIT --skip SKIP`<br>
 * `lang`: the language of the corpus, 'de' or 'en' (needed to get the corpus from the correct subfolder of the data folder) <br>
 * `lines`: number of lines, i.e. sentences, each shard file should contain; the last shard might contain less sentences <br>
-* `split`: optional, which split of the corpus to split futher, default is 'train' <br>
-* `skip`: optional, can be used to skip lines at the beginning of the original data file, e.g. if the first 1000 lines should not be included in the shard because they were already preprocessed set `--skip 1000` if provided then the enumeration of the shards starts at 1 instead of at 0 <br>
+* `split`: optional, which split of the corpus to split further into shards, default is 'train' <br>
+* `skip`: optional, can be used to skip lines at the beginning of the original data file, e.g. if the first 1000 lines should not be included in the shard because they were already preprocessed set `--skip 1000`. If provided then the enumeration of the shards starts at 1 instead of at 0 <br>
 
 This will create a folder data_preprocessed/[lang] in the main repository folder and create all splitted shard files in that folder. E.g. if `--split train` then files train_0.src, train_1.src, train_2.src will be created as well as the corresponding target files train_0.tgt, train_1.tgt and train_2.tgt. 
 
